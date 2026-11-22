@@ -16,7 +16,6 @@
   "remapShortcuts": {
     "global": [
       { "originalKeys": "17;32",    "exactMatch": false, "newRemapKeys": "91;83",    "operationType": 0 },
-      { "originalKeys": "17;81",    "exactMatch": false, "newRemapKeys": "18;115",   "operationType": 0 },
       { "originalKeys": "17;9",     "exactMatch": false, "newRemapKeys": "18;9",     "operationType": 0 },
       { "originalKeys": "91;9",     "exactMatch": false, "newRemapKeys": "17;9",     "operationType": 0 },
       { "originalKeys": "17;37",    "exactMatch": false, "newRemapKeys": "36",       "operationType": 0 },

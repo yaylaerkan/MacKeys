@@ -57,7 +57,6 @@ MacKeys makes **Command work like Command**, brings back the Mac shortcuts you h
 | <kbd>⌘ Tab</kbd> / <kbd>⌘ ⇧ Tab</kbd> | Switch apps |
 | <kbd>⌃ Tab</kbd> | Switch browser tabs |
 | <kbd>⌘ Space</kbd> | Search (like Spotlight) |
-| <kbd>⌘ Q</kbd> | Quit the app |
 | <kbd>⌘ ←</kbd> / <kbd>⌘ →</kbd> | Start / end of line (add <kbd>⇧</kbd> to select) |
 | <kbd>⌘ ↑</kbd> / <kbd>⌘ ↓</kbd> | Top / bottom of the document (add <kbd>⇧</kbd> to select) |
 | <kbd>⌥ ←</kbd> / <kbd>⌥ →</kbd> | Previous / next word (add <kbd>⇧</kbd> to select) |
@@ -156,6 +155,7 @@ MacKeys has two parts:
 - Windows cannot see the Magic Keyboard's <kbd>fn</kbd> key, so the media/brightness actions replace F1, F2 and F7–F12 while Mac keys are active. Shortcuts that rely on those F-keys, such as F2 rename, F11 full screen and F12 DevTools, are not available during that time.
 - While an Apple keyboard is connected, the remapping also applies to any other keyboard you type on at the same time. Windows remappers can't tell keyboards apart.
 - ⌘L locks the screen (see [Why not ⌘L?](#-why-not-l)).
+- ⌘Q is intentionally **not** mapped to "quit app" (Alt+F4): in games ⌘ is Ctrl, and Ctrl+Q is a common in-game key (e.g. League of Legends), so it kept closing the game. If you're about to play, you can also switch Mac keys **Off** from the tray.
 - PowerToys remaps don't apply inside apps running as administrator unless PowerToys also runs elevated. The brightness keys work everywhere.
 - External monitor brightness requires **DDC/CI** to be enabled in the monitor's own menu. Most monitors have it on by default.
 
@@ -170,7 +170,7 @@ MacKeys has two parts:
 **Apple Magic Keyboard'u Windows'ta Mac'teki gibi kullanın.**
 
 MacKeys şunları yapar:
-- Command tuşu Mac'teki gibi çalışır (<kbd>⌘C</kbd>, <kbd>⌘V</kbd>, <kbd>⌘Tab</kbd>, <kbd>⌘Q</kbd>, <kbd>⌘Space</kbd>…).
+- Command tuşu Mac'teki gibi çalışır (<kbd>⌘C</kbd>, <kbd>⌘V</kbd>, <kbd>⌘Tab</kbd>, <kbd>⌘Space</kbd>…).
 - Mac'teki ekran görüntüsü kısayolları gelir: <kbd>⌘⇧3</kbd> tüm ekran, <kbd>⌘⇧4</kbd> seçili alan, <kbd>⌘⇧5</kbd> ekran kaydı.
 - <kbd>⌃⌘Q</kbd> ekranı kilitler.
 - <kbd>⌘←</kbd>/<kbd>⌘→</kbd> imleci satırın başına/sonuna, <kbd>⌘↑</kbd>/<kbd>⌘↓</kbd> belgenin başına/sonuna götürür. <kbd>⇧</kbd> ile birlikte basınca metni seçer.
