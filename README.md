@@ -61,6 +61,7 @@ MacKeys makes **Command work like Command**, brings back the Mac shortcuts you h
 | <kbd>⌘ ↑</kbd> / <kbd>⌘ ↓</kbd> | Top / bottom of the document (add <kbd>⇧</kbd> to select) |
 | <kbd>⌥ ←</kbd> / <kbd>⌥ →</kbd> | Previous / next word (add <kbd>⇧</kbd> to select) |
 | <kbd>⌥ ⌫</kbd> | Delete the previous word |
+| <kbd>⌥ Q</kbd> <kbd>⌥ 3</kbd> <kbd>⌥ 4</kbd> <kbd>⌥ 7</kbd> <kbd>⌥ 8</kbd> <kbd>⌥ 9</kbd> <kbd>⌥ 0</kbd> | `@` `#` `$` `{` `[` `]` `}` on a Turkish Q layout. The left ⌥ acts as AltGr for these, like Option on a Mac. Also <kbd>⌥ *</kbd> `\`, <kbd>⌥ <</kbd> `\|`, <kbd>⌥ Ü</kbd> `~`, <kbd>⌥ E</kbd> `€`. The right ⌥ is AltGr anyway. |
 | <kbd>⌘ [</kbd> / <kbd>⌘ ]</kbd> | Browser back / forward (<kbd>⌘ Ğ</kbd> / <kbd>⌘ Ü</kbd> on a Turkish layout) |
 | <kbd>⌘ ⇧ 3</kbd> | Screenshot of the whole screen, saved to *Pictures\Screenshots* |
 | <kbd>⌘ ⇧ 4</kbd> | Screenshot of a selected area |
@@ -155,7 +156,7 @@ MacKeys has two parts:
 - Windows cannot see the Magic Keyboard's <kbd>fn</kbd> key, so the media/brightness actions replace F1, F2 and F7–F12 while Mac keys are active. Shortcuts that rely on those F-keys, such as F2 rename, F11 full screen and F12 DevTools, are not available during that time.
 - While an Apple keyboard is connected, the remapping also applies to any other keyboard you type on at the same time. Windows remappers can't tell keyboards apart.
 - ⌘L locks the screen (see [Why not ⌘L?](#-why-not-l)).
-- ⌘Q is intentionally **not** mapped to "quit app" (Alt+F4): in games ⌘ is Ctrl, and Ctrl+Q is a common in-game key (e.g. League of Legends), so it kept closing the game. If you're about to play, you can also switch Mac keys **Off** from the tray.
+- ⌘Q is intentionally **not** mapped to "quit app" (Alt+F4): in games ⌘ is Ctrl, and Ctrl+Q is a common in-game key (e.g. League of Legends), so it kept closing the game. If you're about to play, you can also switch Mac keys **Off** from the tray. This matters even more because ⌥ + Q/E/3/4… now type symbols, so in-game Alt shortcuts such as LoL self-cast won't work while Mac keys are on.
 - PowerToys remaps don't apply inside apps running as administrator unless PowerToys also runs elevated. The brightness keys work everywhere.
 - External monitor brightness requires **DDC/CI** to be enabled in the monitor's own menu. Most monitors have it on by default.
 
@@ -175,6 +176,7 @@ MacKeys şunları yapar:
 - <kbd>⌃⌘Q</kbd> ekranı kilitler.
 - <kbd>⌘←</kbd>/<kbd>⌘→</kbd> imleci satırın başına/sonuna, <kbd>⌘↑</kbd>/<kbd>⌘↓</kbd> belgenin başına/sonuna götürür. <kbd>⇧</kbd> ile birlikte basınca metni seçer.
 - <kbd>⌥←</kbd>/<kbd>⌥→</kbd> kelime kelime gider (<kbd>⇧</kbd> ile seçer), <kbd>⌥⌫</kbd> önceki kelimeyi siler.
+- Sembolleri Mac'teki gibi sol ⌥ ile yazarsınız: <kbd>⌥Q</kbd> `@`, <kbd>⌥3</kbd> `#`, <kbd>⌥4</kbd> `$`, <kbd>⌥7</kbd> `{`, <kbd>⌥8</kbd> `[`, <kbd>⌥9</kbd> `]`, <kbd>⌥0</kbd> `}`, <kbd>⌥*</kbd> `\`, <kbd>⌥<</kbd> `|`, <kbd>⌥Ü</kbd> `~`, <kbd>⌥E</kbd> `€`. Sağ ⌥ zaten AltGr olarak çalışır.
 - <kbd>⌘Ğ</kbd>/<kbd>⌘Ü</kbd> tarayıcıda geri/ileri gider. Bunlar Mac'teki ⌘[ / ⌘] kısayollarının Türkçe klavyedeki karşılığı.
 - Üst sıradaki tuşlar çalışır:
   - <kbd>F1</kbd>/<kbd>F2</kbd> mouse hangi ekrandaysa onun parlaklığını değiştirir (harici monitör dahil) ve Windows 11'in ses göstergesine benzeyen bir gösterge çıkar.
